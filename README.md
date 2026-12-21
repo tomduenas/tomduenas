@@ -1,8 +1,8 @@
-<h1 align="center">tomduenas</h1>
-
-<p align="center">
-  <strong>Automated Lean 4 Formalization &amp; Verified Mathematics</strong>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="tomduenas — Automated Lean 4 Formalization and Verified Mathematics" src="./assets/hero-light.svg" width="100%">
+</picture>
 
 <p align="center">
   <a href="https://lefttosolve.com/a/tomduenas">Left to Solve Profile</a>
